@@ -5,7 +5,7 @@ const NameInput = ({ name, setName, email, setEmail, password, setPassword }) =>
   return (
     <View style={styles.container}>
       <TextInput
-        placeholder="Full Name"
+        placeholder="Full"
         value={name}
         onChangeText={setName}
         style={styles.input}
